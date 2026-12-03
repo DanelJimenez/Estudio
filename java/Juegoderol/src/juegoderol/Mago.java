@@ -15,8 +15,7 @@ public class Mago extends Luchador {
     private int enfriamiento = 0;
 
     // CONSTRUCTOR - Inicialización
-    public Mago(String nombre, int HP, int ataque,
-                int fuerza, int agilidad, int inteligencia) {
+    public Mago(String nombre, int HP, int ataque, int fuerza, int agilidad, int inteligencia) {
 
         // SUPER - Herencia
         super(nombre, HP, ataque, fuerza, agilidad, inteligencia);
