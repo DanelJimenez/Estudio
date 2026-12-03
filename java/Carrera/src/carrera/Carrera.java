@@ -4,17 +4,25 @@
  */
 package carrera;
 
+import java.util.Random;
+
 /**
  *
  * @author Danel
  */
 public class Carrera {
+    private int corredor1;
+    private int corredor2;
+    private int meta;
+    private int obstaculo;
 
-    /**
-     * @param args the command line arguments
-     */
-    public static void main(String[] args) {
-        // TODO code application logic her
-    }
+    private final Random random = new Random();
+    
+    public Carrera() {
+    this.corredor1 = 0;
+    this.corredor2 = 0;
+    this.meta = 1000;
+    this.obstaculo = 15;
+}
     
 }
