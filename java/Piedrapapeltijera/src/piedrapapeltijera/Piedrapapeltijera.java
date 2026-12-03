@@ -72,7 +72,7 @@ public class Piedrapapeltijera {
      System.out.println("Ganador Computador: " + computadorpoints);
    }
     else {
-    System.out.println("Partida terminada");
+    System.out.println("partida cancelada");
 }
     }
         
