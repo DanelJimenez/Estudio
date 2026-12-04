@@ -1,12 +1,14 @@
 //import React from 'react'
-
+import './Inicio.css'
 const Inicio = () => {
   return (
     <div>
-
-         <h1>Colegio Horizonte</h1>
-         <p> Más de 25 años formando niños y jovenes con valores, ciencia y tecnologia </p>
-         <button>Inscribete ahora</button>
+        <div className='banner'>
+        <h1 className='h'>Colegio Horizonte</h1>
+         <p className='texto'> Más de 25 años formando niños y jovenes con valores, ciencia y tecnologia </p>
+         <button className='btn'>Inscribete ahora</button>
+        </div>
+         
 
          
         <h2>¿Por qué elegirnos?</h2>

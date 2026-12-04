@@ -1,23 +1,23 @@
-import { Routes, Route } from 'react-router-dom'
-import Navbar from './Components/Navbar/Navbar'
-import Footer from './Components/Footer/Footer'
 import Inicio from './Pages/Inicio/Inicio'
-import Contacto from './Pages/Contacto/Contacto'
-import './App.css'
+import Navbar from './Components/Navbar/Navbar'
+import Nosotros from './Pages/Nosotros/Nosotros'
+import Programas from './Pages/Programas/Programas'
+import { Routes, Route } from 'react-router-dom'
 
-function App() {
-  return (
-    <>
-      <Navbar />
-
-      <Routes>
-        <Route path="/" element={<Inicio />} />
-        <Route path="/contacto" element={<Contacto />} />
-      </Routes>
-
-      <Footer />
-    </>
-  )
+const App = () => {
+    return (
+        <div>
+            <Navbar />
+            <Routes>
+                <Route path="/" element={<Inicio />} />
+                <Route path="/Inicio" element={<Inicio />} />
+                <Route path="/Nosotros" element={<Nosotros />} />
+                <Route path="/Programas" element={<Programas />} />
+            </Routes>
+        </div>
+    )
 }
 
 export default App
+
+

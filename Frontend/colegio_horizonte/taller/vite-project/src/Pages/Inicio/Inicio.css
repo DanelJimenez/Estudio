@@ -1,0 +1,31 @@
+.banner{
+    position: absolute;
+    top: 80px;
+    padding: 20px;
+    background: linear-gradient(#153d73, #205f96, #031129);
+    width: 80%;
+    height: 70%;
+    box-sizing: border-box;
+    position: relative;
+
+}
+.btn{   
+    background-color: yellow;
+    padding: 15px;
+    top: -60px;
+    border-radius: 10px;
+}
+.texto  {
+   background-color: #0B2A4A;
+    color: white;
+    padding: 20px;
+}
+.h {
+    font-size: 24px;
+    margin: 5px 0 20px;
+}
+
+.texto {
+    font-size: 16px;
+    margin: 0;
+}
