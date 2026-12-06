@@ -1,31 +1,107 @@
-.banner{
-    position: absolute;
-    top: 80px;
-    padding: 20px;
-    background: linear-gradient(#153d73, #205f96, #031129);
-    width: 80%;
-    height: 70%;
-    box-sizing: border-box;
-    position: relative;
+.inicio {
+  width: 80%;
+  max-width: 1100px;
+  margin: 30px auto;
+  text-align: left;
+}
 
+.banner {
+  position: relative;
+  width: 100%;
+  background: #031129;
+  border-radius: 8px;
+  overflow: hidden;
+  padding-bottom: 18px;
 }
-.btn{   
-    background-color: yellow;
-    padding: 15px;
-    top: -60px;
-    border-radius: 10px;
+
+.banner::before {
+  content: "";
+  display: block;
+  height: 150px;
+  background: linear-gradient(#153d73, #205f96);
 }
-.texto  {
-   background-color: #0B2A4A;
-    color: white;
-    padding: 20px;
+
+.banner::after {
+  content: "";
+  position: absolute;
+  top: -70px;
+  right: -60px;
+  width: 320px;
+  height: 220px;
+  background-color: #45a7d1;
+  border-radius: 50%;
 }
+
 .h {
-    font-size: 24px;
-    margin: 5px 0 20px;
+  background-color: #0d3048;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  margin: 0;
+  padding: 25px 20px 12px;
+  text-align: left;
 }
 
 .texto {
-    font-size: 16px;
-    margin: 0;
+  background-color: #0d3048;
+  color: white;
+  font-size: 14px;
+  margin: 0;
+  padding: 5px 20px 18px;
+  text-align: left;
+}
+
+.btn {
+  display: block;
+  background-color: #ffcf32;
+  color: #031129;
+  padding: 12px 20px;
+  margin-left: 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.titulo {
+  color: #153d73;
+  font-size: 22px;
+  font-weight: bold;
+  margin: 30px 0 15px;
+}
+
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.tarjeta {
+  background-color: white;
+  border-top: 3px solid #ffcf32;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.tarjeta h3 {
+  color: #222;
+  font-size: 17px;
+  margin: 5px 0;
+}
+
+.tarjeta p {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 650px) {
+  .inicio {
+    width: 92%;
+  }
+
+  .tarjetas {
+    grid-template-columns: 1fr;
+  }
 }

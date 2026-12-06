@@ -1,0 +1,119 @@
+.admisiones {
+  width: 80%;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+.contenedor-admisiones {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.banner-admisiones {
+  position: relative;
+  height: 300px;
+  background: linear-gradient(#891d30, #cc4651);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-admisiones::before {
+  content: "";
+  position: absolute;
+  top: -65px;
+  right: -100px;
+  width: 250px;
+  height: 215px;
+  background-color: #ff7079;
+  border-radius: 50%;
+}
+
+.banner-admisiones::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 60px;
+  background-color: #790719;
+}
+
+.banner-admisiones h1 {
+  position: relative;
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  z-index: 1;
+}
+
+.proceso h2 {
+  color: #153d73;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.proceso ol {
+  padding-left: 20px;
+  margin: 0;
+  color: #333;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.proceso li {
+  margin-bottom: 10px;
+}
+
+.documentos {
+  margin-top: 35px;
+  overflow-x: auto;
+}
+
+.documentos h2 {
+  color: #153d73;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.tabla-documentos {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+.tabla-documentos th {
+  background-color: #153d73;
+  color: white;
+  text-align: left;
+  padding: 15px;
+  border: 1px solid #ddd;
+}
+
+.tabla-documentos td {
+  color: #333;
+  padding: 15px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.tabla-documentos th:first-child {
+  width: 57%;
+}
+
+@media (max-width: 700px) {
+  .admisiones {
+    width: 92%;
+  }
+
+  .contenedor-admisiones {
+    grid-template-columns: 1fr;
+  }
+
+  .banner-admisiones {
+    height: 250px;
+  }
+}

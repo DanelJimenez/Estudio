@@ -1,0 +1,56 @@
+.header {
+  background-color: #15396d;
+  color: white;
+  padding: 15px 0;
+  width: 100%;
+}
+
+.header-contenido {
+  width: 80%;
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-texto h1 {
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+  margin: 0 0 5px;
+}
+
+.header-texto p {
+  color: #ffcf32;
+  font-size: 14px;
+  margin: 0;
+}
+
+.logo {
+  width: 55px;
+  height: 55px;
+  border: 2px solid #ffcf32;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.sol {
+  width: 32px;
+  height: 16px;
+  background-color: #ffcf32;
+  border-radius: 32px 32px 0 0;
+  margin-bottom: 3px;
+}
+
+.logo span {
+  width: 35px;
+  color: white;
+  border-top: 2px solid #ffcf32;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+}
