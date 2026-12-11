@@ -117,3 +117,64 @@ img {
     position: static;
     background-color: var(--navbar);
 }
+
+.navbar ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 0;
+    list-style: none;
+}
+
+.navbar a {
+    display: block;
+    padding: 10px 15px;
+    border-radius: 5px;
+    color: var(--blanco);
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    background-color: var(--secundario);
+}
+
+.navbar a.activo {
+    background-color: var(--acento);
+    color: var(--texto);
+    font-weight: bold;
+}
+
+.banner {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+    gap: 25px;
+    background-color: var(--suave);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.banner h1 {
+    font-size: 40px;
+    color: var(--primario);
+}
+
+.etiqueta {
+    color: var(--primario);
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.ilustracion {
+    background-color: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+}
+
+.bloque {
+    margin-top: 35px;
+}
