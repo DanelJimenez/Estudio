@@ -42,7 +42,7 @@
             <p><strong>Ubicacion:</strong> Popayan Cauca Colombia</p>
             <p><strong>Correo:</strong> tecnofix@hotmail.com</p>
             <p><strong>Celular:</strong> 3197349007</p>
-            <p><strong>Horario de ejemplo:</strong> Lunes a Sabado 6:00 am a 6:00 pm</p>
+            <p><strong>Horario</strong> Lunes a Sabado 6:00 am a 6:00 pm</p>
         </address>
 
        <p class="nota">Formulario</p>
@@ -63,6 +63,18 @@
         <label for="celular">Celular</label>
         <input id="celular" type="tel" pattern="[0-9]{10}" maxlength="10" required placeholder="10 digitos" title="ingresa 10 digitos">
         </div>
+
+        <div class="campo">
+        <label for="servicio">Servicio</label>
+        <select id="servicio" required>
+        <option value="" disabled selected>Selecciona una opcion</option>
+        <option value="diagnostico">Diagnostico general</option>
+        <option value="computador">Mantenimiento de computador</option>
+        <option value="portatil">Reparacion de portatil</option>
+        <option value="celular">Reparacion de celular</option>
+        <option value="accesorio">Compra de accesorio</option>
+        <option value="otro">Otro</option>
+        </select>
 
     </main>
 
