@@ -269,3 +269,15 @@ img {
     border-radius: 10px;
     padding: 20px;
 }
+.producto {
+    display: flex;
+    flex-direction: column;
+}
+
+.producto .precio {
+    color: var(--primario);
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: auto;
+    padding-top: 15px;
+}
