@@ -91,3 +91,29 @@ img {
      text-align: center; 
      line-height: 52px; 
     }
+.logo span {
+    color: var(--acento);
+}
+
+.nombre {
+    font-weight: bold;
+    font-size: 27px;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.eslogan {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.ubicacion {
+    margin-left: auto;
+    font-size: 14px;
+}
+
+
+.navbar {
+    position: static;
+    background-color: var(--navbar);
+}
